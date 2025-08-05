@@ -1,0 +1,9 @@
+{
+  "HomePage": {
+    "title": "Bonjour le monde !"
+  },
+  "Content": {
+    "title": "Mon Portfolio",
+    "body": "Je suis un passionné de Vim et un défenseur des onglets, trouvant une efficacité inégalée dans les commandes clavier de Vim et la flexibilité des onglets pour les préférences d'affichage personnelles. Cela s'étend à mon soutien pour le typage statique, où la détection précoce des erreurs garantit un code plus propre, ainsi qu'à ma préférence pour le mode sombre, qui facilite les longues sessions de codage en réduisant la fatigue oculaire."
+  }
+}

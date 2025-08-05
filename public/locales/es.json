@@ -1,0 +1,9 @@
+{
+  "HomePage": {
+    "title": "¡Hola mundo!"
+  },
+  "Content": {
+    "title": "Mi Portafolio",
+    "body": "Soy un entusiasta de Vim y defensor de las pestañas, encontrando una eficiencia incomparable en los comandos de teclas de Vim y la flexibilidad de las pestañas para las preferencias personales de visualización. Esto se extiende a mi apoyo por la tipificación estática, donde la detección temprana de errores asegura un código más limpio, y mi preferencia por el modo oscuro, que alivia las largas sesiones de codificación al reducir la fatiga visual."
+  }
+}
